@@ -1,0 +1,114 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  
+}
+
+body {
+  background-image: url('./assets/play.png');
+  background-size: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  
+  
+}
+
+
+@font-face {
+  font-family: "CloisterBlack" ;
+  src: url('./assets/CloisterBlack.ttf');
+}
+h1 {
+  
+  line-height: 1.1;
+  font-size: 9em; 
+  font-family: "CloisterBlack";
+  margin-top: 0%; 
+  padding-bottom: 0%;
+  right: 18%;
+  top: 0px; 
+  /*position:absolute;*/
+  align-items: center;
+  color: whitesmoke;
+  
+  text-align: center;
+
+}
+
+@font-face {
+  font-family: "Abys-Regular";
+  src: url('./assets/Abys-Regular.otf');
+}
+.button-play {
+  width: 280px;
+  height: 60px;
+  /*position: absolute; */
+  background-color: white;
+  color: black;
+  border: 5px solid #750608;
+  font-family: "arial";
+  font-size: 25px;
+  text-align: center;
+  border-radius: 20px;
+  padding-top: 7px;
+  margin-left: 0px; 
+  margin-top: 40px;
+  justify-content: center;
+
+}
+.button-play:hover {
+  background-color: #b49d9d;
+  border:5px solid #4e0405;
+  
+}
+
+.input-pseudo{
+  width: 255px;
+  height: 40px;
+  font-size: 18px;
+  border: 2px solid white;
+  border-radius: 10px;
+  margin-top: 40px;
+  margin-bottom: 5px;
+  margin-left: 15px;
+  top: 10px;
+}
+.input-pseudo:focus {
+  border-color: #a31010;
+  box-shadow: 0 0 5px #4e0405;
+}
+.input-time{
+  width: 255px;
+  height: 40px;
+  font-size: 18px;
+  border: 2px solid white;
+  border-radius: 10px;
+  margin-left: 35px;
+
+  text-align: center;
+  top: 10px;
+}
+.input-time:focus {
+  border-color: #a31010;
+  box-shadow: 0 0 5px #4e0405;
+}
+
+@font-face {
+  font-family: "Ticketing" ;
+  src: url('./assets/Ticketing.ttf');
+}
+label{
+  
+  color: white;
+  font-family:'Ticketing' ;
+  font-size: 70px;
+  justify-content: center;
+}

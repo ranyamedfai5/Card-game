@@ -1,0 +1,89 @@
+@import url('https://fonts.cdnfonts.com/css/ds-digital');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+
+
+
+
+.game-info {
+  background-color: rgba(112, 111, 111, 0.267);
+    width: 95%; 
+    
+    max-width: 1200px; 
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(204, 0, 0, 0.7);
+    border: 2px solid #f3cbcb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.card-container {
+  display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; 
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+    overflow-y: auto; 
+    max-height: 60vh; 
+}
+
+
+
+.timer-section {
+  
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-left: 290px;
+}
+
+
+.timer {
+  font-family: 'DS-Digital', monospace;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 5px;
+  font-size: 1.5rem;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Animation pour le timer */
+@keyframes timerFlash {
+  0% { opacity: 1; text-shadow: 0 0 10px #cc0000; }
+  50% { opacity: 0.7; text-shadow: 0 0 20px #cc0000; }
+  100% { opacity: 1; text-shadow: 0 0 10px #cc0000; }
+}
+
+.timer-warning {
+  color: #ff0000;
+  animation: pulse 1s infinite;
+}
+/* Style  niveaux */
+.level-indicator {
+  background-color: rgba(204, 0, 0, 0.7);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.score-value {
+  font-size: 24px;
+  transition: all 0.3s;
+}
+
+
+
+@keyframes scoreFlash {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
